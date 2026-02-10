@@ -64,7 +64,7 @@ const Navbar = () => {
               {l}
             </button>
           ))}
-          <Button size="sm" className="mt-2 w-full neon-glow">
+          <Button size="sm" className="mt-2 w-full neon-glow" onClick={() => window.open("/Shivam_Singh_Resume.pdf", "_blank")}>
             View Resume
           </Button>
         </div>
